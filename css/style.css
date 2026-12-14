@@ -1,6 +1,6 @@
 :root {
   color-scheme: light;
-  --page-width: 767px;
+  --page-width: 390px;
   --ink: #30343d;
   --muted: #6f737c;
   --pink: #e95f86;
@@ -583,7 +583,7 @@ a { color: inherit; }
 .seminar__topics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 880px; padding: 0; margin: 0 auto; gap: 12px; list-style: none; }
 .seminar__topics li { position: relative; padding: 18px 18px 18px 48px; border: 1px solid rgb(255 255 255 / 18%); border-radius: 12px; background: rgb(255 255 255 / 9%); font-size: 16px; font-weight: 700; line-height: 1.55; }
 .seminar__topics li::before { position: absolute; top: 17px; left: 18px; color: #f5c3d1; content: "✓"; }
-.seminar__lead { margin: 44px 0 0; font-size: clamp(18px, 2.5vw, 25px); text-align: center; }
+.seminar__lead { margin: 44px 0 0; font-size: clamp(18px, 2.5cqw, 25px); text-align: center; }
 .seminar__lead strong { color: #fff; }
 .cta-button--light { color: var(--teal-deep); background: #fff; box-shadow: 0 16px 40px rgb(13 65 74 / 24%); }
 .cta-button--light > span:last-child { color: #fff; background: var(--pink-deep); }
@@ -591,7 +591,7 @@ a { color: inherit; }
 .footer a { font-size: 14px; text-underline-offset: 4px; }
 .footer p { margin: 10px 0 0; font-size: 13px; line-height: 1.7; }
 
-@media (max-width: 767px) {
+@media (max-width: 390px) {
   html, body { background: #fff; }
   body { min-width: 0; }
   .lp { width: 100%; box-shadow: none; }
@@ -600,7 +600,7 @@ a { color: inherit; }
 @container lp (max-width: 780px) {
   .section { padding: 60px 18px; }
   .section-heading { margin-bottom: 38px; }
-  .section-heading h2 { font-size: clamp(27px, 7.7vw, 36px); line-height: 1.42; }
+  .section-heading h2 { font-size: clamp(27px, 7.7cqw, 36px); line-height: 1.42; }
   .section-heading p { margin-top: 12px; font-size: 14px; }
   .mobile-break { display: initial; }
   .cta-button { min-height: 66px; padding: 14px 15px 14px 20px; margin-top: 40px; border-radius: 15px; font-size: 16px; }
@@ -612,9 +612,9 @@ a { color: inherit; }
   .hero__service { width: 100%; margin: 36px 0 12px; font-size: clamp(32px, 10.5cqw, 58px); }
   .hero__social-icon--instagram { top: 50px; }
   .hero__social-icon--tiktok { top: 130px; }
-  .hero__labels { width: calc(100vw - 28px); max-width: 520px; grid-template-columns: repeat(3, minmax(0, 1fr)); justify-content: center; gap: clamp(4px, 1.8vw, 11px); }
-  .hero__labels span { min-width: 0; padding: 10px 2px; background: rgb(255 255 255 / 93%); font-size: clamp(11px, 2.6vw, 15px); }
-  .hero__labels strong { margin-top: 2px; font-size: clamp(20px, 5vw, 28px); }
+  .hero__labels { width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); justify-content: center; gap: clamp(4px, 1.8cqw, 11px); }
+  .hero__labels span { min-width: 0; padding: 10px 2px; background: rgb(255 255 255 / 93%); font-size: clamp(11px, 2.6cqw, 15px); }
+  .hero__labels strong { margin-top: 2px; font-size: clamp(20px, 5cqw, 28px); }
   .hero__photo {
     position: absolute;
     top: 0;
@@ -635,22 +635,22 @@ a { color: inherit; }
     background: linear-gradient(90deg, #fff7f6 0%, rgb(255 247 246 / 96%) 41%, rgb(255 247 246 / 48%) 69%, transparent 82%);
     box-shadow: none;
   }
-  .cta-button--hero { position: relative; z-index: 5; width: calc(100vw - 28px); max-width: 620px; margin-top: 18px; }
+  .cta-button--hero { position: relative; z-index: 5; width: 100%; margin-top: 18px; }
 
   .needs { padding-right: 15px; padding-left: 15px; }
   .needs .section-heading { margin-bottom: 30px; }
-  .needs .section-heading h2 { padding: 0 27px; font-size: clamp(29px, 8.3vw, 35px); line-height: 1.5; }
+  .needs .section-heading h2 { padding: 0 27px; font-size: clamp(29px, 8.3cqw, 35px); line-height: 1.5; }
   .needs .section-heading h2::before { left: 2px; }
   .needs .section-heading h2::after { right: 2px; }
   .needs__list { gap: 22px; }
   .needs__list li { min-height: 0; padding: 22px 15px; border-radius: 18px; }
   .needs__list li::after { bottom: -15px; left: 24px; border-top-width: 17px; border-right-width: 16px; }
-  .needs__list p { font-size: clamp(16px, 4.6vw, 19px); line-height: 1.65; }
+  .needs__list p { font-size: clamp(16px, 4.6cqw, 19px); line-height: 1.65; }
   .comic { width: 100%; padding: 58px 0 66px; }
   .comic__heading { width: calc(100% - 40px); margin-bottom: 30px; }
   .comic__heading::before,
   .comic__heading::after { top: 49px; width: 26px; }
-  .comic__heading h2 { font-size: clamp(30px, 9vw, 38px); }
+  .comic__heading h2 { font-size: clamp(30px, 9cqw, 38px); }
   .comic__heading p { margin-top: 14px; font-size: 13px; }
   .comic__frame { width: calc(100% - 16px); border-radius: 12px; }
   .comic__button { width: calc(100% - 36px); }
@@ -674,13 +674,13 @@ a { color: inherit; }
   .seminar__topics li::before { top: 14px; left: 15px; }
 }
 
-@media (max-width: 480px) {
+@container lp (max-width: 480px) {
   .hero__photo { background-position: center, 53% center; }
   .hero__service { margin-top: 32px; }
   .hero__social-icon--instagram { left: auto; right: 14%; }
 }
 
-@media (max-width: 360px) {
+@container lp (max-width: 360px) {
   .section { padding-right: 15px; padding-left: 15px; }
   .comic { width: 100%; padding-right: 0; padding-left: 0; }
   .hero__content { padding-right: 11px; padding-left: 11px; }

@@ -1,6 +1,6 @@
 :root {
   color-scheme: light;
-  --page-width: 390px;
+  --page-width: 768px;
   --ink: #30343d;
   --muted: #6f737c;
   --pink: #e95f86;
@@ -604,7 +604,7 @@ a { color: inherit; }
 .footer a { font-size: 14px; text-underline-offset: 4px; }
 .footer p { margin: 10px 0 0; font-size: 13px; line-height: 1.7; }
 
-@media (max-width: 390px) {
+@media (max-width: 768px) {
   html, body { background: #fff; }
   body { min-width: 0; }
   .lp { width: 100%; box-shadow: none; }

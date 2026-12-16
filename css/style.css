@@ -184,21 +184,12 @@ a { color: inherit; }
   filter: drop-shadow(0 2px 0 rgb(255 255 255 / 88%)) drop-shadow(0 3px 2px rgb(85 36 91 / 14%));
 }
 .hero__office {
+  padding-top: 1.45em;
   margin: 0 0 10px;
-  color: #165f62;
-  font-size: clamp(13px, 2.6cqw, 18px);
-  font-weight: 800;
+  color: var(--ink);
+  font-size: clamp(11px, 2.15cqw, 15px);
+  font-weight: 700;
   line-height: 1.45;
-  text-shadow: 0 1px 2px #fff;
-}
-.hero__office::before {
-  display: inline-block;
-  width: .85em;
-  height: 1px;
-  margin-right: .5em;
-  background: currentColor;
-  content: "";
-  vertical-align: middle;
 }
 .hero__labels {
   position: relative;

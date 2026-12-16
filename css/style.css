@@ -225,6 +225,7 @@ a { color: inherit; }
   transform: rotate(-13deg);
 }
 .hero__labels strong { display: block; margin: 3px 0 0; color: #df1264; font-size: 31px; line-height: 1; }
+.hero__hours { margin-top: 3px; font-size: 1em; }
 .cta-button--hero { margin: 34px 0 0; }
 .hero__photo {
   position: relative;

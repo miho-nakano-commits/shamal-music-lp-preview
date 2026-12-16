@@ -451,7 +451,8 @@ a { color: inherit; }
   white-space: nowrap;
 }
 .features,
-.skills {
+.skills,
+.work-section {
   --card-inset: clamp(14px, 3.6cqw, 28px);
   padding-bottom: clamp(36px, 8cqw, 64px);
 }
@@ -556,6 +557,16 @@ a { color: inherit; }
 @container lp (min-width: 690px) {
   .features__list { --feature-columns: 3; }
 }
+
+/* 取り組む2つのお仕事 */
+.work-section { background: #fff; }
+.work-section .skills__grid { gap: 0; }
+.work-section .skill-card {
+  padding: clamp(12px, 2.5cqw, 22px) 0;
+  border-radius: 0;
+  background: transparent;
+}
+.work-section .skill-card + .skill-card { border-top: 1px solid var(--line); }
 
 /* Voices */
 .voices { position: relative; background: linear-gradient(180deg, #eef9f8, #f8fcfc); }

@@ -343,93 +343,6 @@ a { color: inherit; }
   background: linear-gradient(transparent 68%, #fffcae 68%);
 }
 
-/* Comic */
-.comic {
-  position: relative;
-  width: 100%;
-  padding: clamp(64px, 9vw, 92px) 0 clamp(70px, 9vw, 96px);
-  margin-inline: auto;
-  overflow: hidden;
-  background:
-    radial-gradient(circle at 92% 4%, rgb(233 95 134 / 12%) 0 72px, transparent 73px),
-    radial-gradient(circle at 5% 19%, rgb(44 158 157 / 10%) 0 45px, transparent 46px),
-    linear-gradient(180deg, #fff9f0 0%, #fffdf9 34%, #fff 100%);
-}
-.comic__heading {
-  position: relative;
-  width: min(calc(100% - 48px), 620px);
-  margin: 0 auto 42px;
-  text-align: center;
-}
-.comic__heading::before,
-.comic__heading::after {
-  position: absolute;
-  top: 58px;
-  width: 36px;
-  height: 2px;
-  border-radius: 999px;
-  background: var(--teal);
-  content: "";
-}
-.comic__heading::before { left: 0; transform: rotate(55deg); }
-.comic__heading::after { right: 0; transform: rotate(-55deg); }
-.comic__eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  margin-bottom: 12px;
-  color: var(--pink-deep);
-  font-size: 12px;
-  font-weight: 900;
-  letter-spacing: .22em;
-}
-.comic__eyebrow::before,
-.comic__eyebrow::after { width: 22px; height: 1px; background: currentColor; content: ""; }
-.comic__heading h2 {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin: 0;
-  color: var(--ink);
-  font-size: clamp(30px, 5.5vw, 48px);
-  font-weight: 900;
-  letter-spacing: -.03em;
-  line-height: 1.25;
-}
-.comic__heading h2 span { color: var(--teal-deep); font-size: .65em; letter-spacing: .06em; }
-.comic__heading h2 strong {
-  position: relative;
-  display: inline-block;
-  margin-top: 5px;
-  padding: 0 12px 4px;
-  font-weight: 900;
-  z-index: 0;
-}
-.comic__heading h2 strong::after {
-  position: absolute;
-  right: 0;
-  bottom: 5px;
-  left: 0;
-  height: 12px;
-  border-radius: 999px;
-  background: linear-gradient(90deg, rgb(233 95 134 / 24%), rgb(44 158 157 / 22%));
-  content: "";
-  z-index: -1;
-}
-.comic__heading p { margin: 18px 0 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
-.comic__frame {
-  position: relative;
-  width: min(calc(100% - 28px), 724px);
-  margin: 0 auto;
-  overflow: hidden;
-  border: 1px solid #eadfd5;
-  border-radius: 22px;
-  background: #fff;
-  box-shadow: 0 20px 46px rgb(87 67 57 / 13%);
-}
-.comic__base { display: block; width: 100%; height: auto; margin: 0; }
-.comic__button { width: min(calc(100% - 48px), 620px); }
-
 /* 特徴とスキルの見出し帯 */
 .section-band {
   padding: clamp(22px, 5.4cqw, 44px) 14px;
@@ -715,14 +628,6 @@ a { color: inherit; }
   .needs__list li { min-height: 0; padding: 22px 15px; border-radius: 18px; }
   .needs__list li::after { bottom: -15px; left: 24px; border-top-width: 17px; border-right-width: 16px; }
   .needs__list p { font-size: clamp(16px, 4.6cqw, 19px); line-height: 1.65; }
-  .comic { width: 100%; padding: 58px 0 66px; }
-  .comic__heading { width: calc(100% - 40px); margin-bottom: 30px; }
-  .comic__heading::before,
-  .comic__heading::after { top: 49px; width: 26px; }
-  .comic__heading h2 { font-size: clamp(30px, 9cqw, 38px); }
-  .comic__heading p { margin-top: 14px; font-size: 13px; }
-  .comic__frame { width: calc(100% - 16px); border-radius: 12px; }
-  .comic__button { width: calc(100% - 36px); }
 
   .voice,
   .voice--offset { grid-template-columns: 1fr; margin-left: 0; }
@@ -751,7 +656,6 @@ a { color: inherit; }
 
 @container lp (max-width: 360px) {
   .section { padding-right: 15px; padding-left: 15px; }
-  .comic { width: 100%; padding-right: 0; padding-left: 0; }
   .hero__content { padding-right: 11px; padding-left: 11px; }
   .needs .section-heading h2 { padding-inline: 22px; font-size: 25px; }
   .section-heading--seminar h2 { font-size: clamp(23px, 7.2cqw, 27px); }

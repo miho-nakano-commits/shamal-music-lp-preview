@@ -511,47 +511,46 @@ a { color: inherit; }
   object-fit: cover;
 }
 .feature-card__photo { aspect-ratio: 16 / 9; }
-.feature-flow {
-  display: grid;
-  gap: 12px;
-  padding: 8px;
-  margin: 0;
-  border-radius: 9px;
-  background: #f0f8f7;
-  list-style: none;
-  text-align: center;
-}
-.feature-flow li {
-  position: relative;
-  padding: 4px 3px;
-  border-radius: 5px;
-  color: #175a60;
-  background: #fff;
-  font-size: clamp(11px, 2.7cqw, 14px);
-  font-weight: 800;
-  line-height: 1.45;
-}
-.feature-flow li + li::before {
-  position: absolute;
-  top: -10px;
-  left: 50%;
-  width: 5px;
-  height: 5px;
-  border-right: 1.5px solid var(--teal-deep);
-  border-bottom: 1.5px solid var(--teal-deep);
-  content: "";
-  transform: translateX(-50%) rotate(45deg);
-}
-.feature-flow li:last-child {
-  color: #8f2453;
-  background: #fae3ed;
-}
 .feature-card p,
 .skill-card p {
   margin: 12px 0 0;
   color: #565b63;
   font-size: clamp(14px, 2.1cqw, 16px);
   line-height: 1.75;
+}
+
+.feature-exchange {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 7px 4px;
+  margin: 0;
+  border-radius: 9px;
+  background: #fff5f6;
+  text-align: center;
+}
+.feature-exchange img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.feature-card .feature-exchange p {
+  max-width: 100%;
+  padding: 3px 5px;
+  margin: 0;
+  border-radius: 6px;
+  font-size: clamp(11px, 2.7cqw, 14px);
+  font-weight: 800;
+  line-height: 1.4;
+}
+.feature-exchange__delivery {
+  color: #175a60;
+  background: #e9f8f7;
+}
+.feature-exchange__reply {
+  color: #8f2453;
+  background: #fae3ed;
 }
 
 /* 学べるスキル */

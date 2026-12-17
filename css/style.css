@@ -555,10 +555,11 @@ a { color: inherit; }
 
 .features__access {
   flex: 0 0 100%;
-  margin: 0;
+  margin: clamp(2px, 1cqw, 8px) 0 0;
   color: #565b63;
-  font-size: clamp(14px, 2.1cqw, 16px);
+  font-size: clamp(12px, 1.9cqw, 14px);
   line-height: 1.75;
+  text-align: center;
 }
 
 /* 学べるスキル */
@@ -598,6 +599,7 @@ a { color: inherit; }
 
 @container lp (min-width: 690px) {
   .features__list { --feature-columns: 3; }
+  .feature-card:nth-child(-n + 2) { --feature-columns: 2; }
 }
 
 /* 取り組む2つのお仕事 */

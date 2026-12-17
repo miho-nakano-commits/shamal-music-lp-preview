@@ -526,7 +526,7 @@ a { color: inherit; }
   padding: 7px 4px;
   margin: 0;
   border-radius: 9px;
-  background: #fff5f6;
+  background: #fdf5dc;
   text-align: center;
 }
 .feature-exchange img {
@@ -550,7 +550,7 @@ a { color: inherit; }
 }
 .feature-exchange__reply {
   color: #8f2453;
-  background: #fae3ed;
+  background: #ffefc0;
 }
 
 /* 学べるスキル */
